@@ -89,7 +89,7 @@
   </header>
   <main>
     <p class="meta">
-      Son güncelleme: 9 Aralık 2026 (Europe/Istanbul)<br>
+      Son güncelleme: 15 Aralık 2026 (Europe/Istanbul)<br>
       Uygulama: Kuran, Meal ve Namaz Vakti &nbsp;·&nbsp; Paket adları: com.berk.kelime_meal, kelimemeali.com<br>
       Geliştirici: Şahsuvar &nbsp;·&nbsp; İletişim: <a href="mailto:kuranmealvenamaz@gmail.com">kuranmealvenamaz@gmail.com</a>
     </p>
@@ -116,10 +116,11 @@
     <p>Bu bilgiler siz silene, uygulama verilerini temizleyene ya da uygulamayı kaldırana kadar cihazda kalır. Güncellemelerde silinmez.</p>
 
     <h2>4. Konum</h2>
-    <p>Konum izni isteğe bağlıdır. İzin verirseniz yalnızca yaklaşık konum (ACCESS_COARSE_LOCATION), yalnızca uygulama açıkken ve sizin isteğinizle alınır; arka planda konum takip edilmez.</p>
-    <p>Kullanım amacı: namaz vakitleri için en yakın il/ilçeyi bulmak, kıble yönünü ve hava durumunu göstermek.</p>
-    <p>Hava durumu için enlem/boylam Open-Meteo’ya, konumun adını (semt/ilçe) bulmak için OpenStreetMap Nominatim’e gönderilir. Bu istekler geliştiriciye gitmez ve geliştirici tarafından saklanmaz.</p>
-    <p>İzin vermeden il/ilçeyi ve hava durumu şehrini elle seçebilirsiniz.</p>
+    <p>Konum izni isteğe bağlıdır. Uygulama isteğe bağlı olarak hassas konum (ACCESS_FINE_LOCATION) ve yaklaşık konum (ACCESS_COARSE_LOCATION) kullanabilir; konum yalnızca uygulama açıkken alınır, arka planda hiçbir zaman takip edilmez.</p>
+    <p>Konum yalnızca siz otomatik konumu açtığınızda kullanılır: namaz vakitleri, ilçe eşleştirmesi ve mahalle/cadde adı ile hava durumu için.</p>
+    <p>Adres ve ilçe bulmak için koordinatlar OpenStreetMap Nominatim’e, hava durumu için Open-Meteo’ya gönderilir.</p>
+    <p>Konum geliştiriciye gönderilmez, hiçbir sunucuda saklanmaz ve reklam için kullanılmaz.</p>
+    <p>İzin vermezseniz uygulama yaklaşık konumu ya da il/ilçe elle seçimini kullanır; hava durumu şehrini de elle seçebilirsiniz.</p>
 
     <h2>5. Namaz vakitleri ve hava durumu servisleri</h2>
     <ul>
@@ -180,10 +181,10 @@
 
     <section class="en" lang="en">
       <h2>Privacy Policy (English)</h2>
-      <p class="meta">Last updated: 9 December 2026 (Europe/Istanbul). Developer: Şahsuvar. Contact: <a href="mailto:kuranmealvenamaz@gmail.com">kuranmealvenamaz@gmail.com</a></p>
+      <p class="meta">Last updated: 15 December 2026 (Europe/Istanbul). Developer: Şahsuvar. Contact: <a href="mailto:kuranmealvenamaz@gmail.com">kuranmealvenamaz@gmail.com</a></p>
       <p>“Kuran, Meal ve Namaz Vakti” (formerly Kuran Renkli Kelime Mealli / Kelime Meal; packages com.berk.kelime_meal and kelimemeali.com) shows no ads, needs no account and sells no data. There is no analytics, advertising ID, crash reporting or tracking SDK, and the developer runs no server that receives your data.</p>
       <p>Stored only on your device: bookmarks and settings, prayer-time settings (selected city/district), weather cache, alarm-clock alarms (time, repeat days, label, sound, vibration, snooze interval and count), copies of audio files you pick for alarms, optional downloads and your own backup file. Clearing app data or uninstalling removes them.</p>
-      <p>Location (optional, approximate, foreground only, never in the background) is used to find the nearest city for prayer times, the qibla and weather. Coordinates are sent to Open-Meteo (weather forecast, air quality, city search) and OpenStreetMap Nominatim (place name), never to the developer. You can pick a city manually instead. Prayer times are fetched from ezanvakti.emushaf.net using only the district code.</p>
+      <p>Location (optional) may use precise location (ACCESS_FINE_LOCATION) as well as approximate location, only while the app is open and never in the background. It is used only when you turn on automatic location: for prayer times, district matching and the neighbourhood/street label, and for weather. Coordinates are sent to OpenStreetMap Nominatim (address and district lookup) and Open-Meteo (weather); they are never sent to the developer, not stored on any server and not used for ads. If you decline, the app uses approximate location or manual city/district selection.</p>
       <p>Notifications are used for prayer reminders, adhan and pre-alerts, the countdown to the next prayer (also visible on the lock screen), the alarm clock, the media player and downloads — never for marketing.</p>
       <p>Alarms: exact alarms (SCHEDULE_EXACT_ALARM) let alarms and prayer alerts fire on time; RECEIVE_BOOT_COMPLETED re-arms them after a restart; the full-screen intent (USE_FULL_SCREEN_INTENT) is used only to show the lock-screen ringing screen with Snooze/Dismiss (or Stop for the full-screen adhan option). On Android 14+ you can turn it off; alarms then ring as a high-priority notification.</p>
       <p>Audio you pick for an alarm is chosen through the system file picker (or the system ringtone picker). Only that file is accessed; it is copied into the app’s private storage (or a persistable read grant is kept), is never uploaded and stays on the device. Your music library is not scanned and no storage permission is requested.</p>
