@@ -1,9 +1,11 @@
-# Kuran Renkli Kelime Mealli — Gizlilik politikası
+# Kelime Mealli Kur'an-ı Kerim — Gizlilik politikası
 
-Bu depo, [Kuran Renkli Kelime Mealli](https://github.com/eminstain/kelime-meal-gizlilik) uygulamasının (paket adı `com.berk.kelime_meal`) herkese açık gizlilik politikasını barındırır.
+Bu depo, [Kelime Mealli Kur'an-ı Kerim](https://kelimemeali.com) uygulamasının (paket adları kelimemeali.com, com.berk.kelime_meal) herkese açık gizlilik politikasını barındırır.
 
 - Sayfa: <https://eminstain.github.io/kelime-meal-gizlilik/>
-- Geliştirici: Şahsuvar
-- Uygulamada reklam yoktur, hesap açılmaz, kişisel veri toplanmaz.
+- Web sitesi: <https://kelimemeali.com>
+- Geliştirici: Emin AYDIN
+- Destek: [destek.kelime.meal@gmail.com](mailto:destek.kelime.meal@gmail.com)
+- Uygulamada reklam yoktur, hesap açmak zorunlu değildir ve kişisel veriler geliştiriciye gönderilmez.
 
-Sorular için [Issues](https://github.com/eminstain/kelime-meal-gizlilik/issues) bölümünü kullanabilirsiniz.
+Sorular için [destek.kelime.meal@gmail.com](mailto:destek.kelime.meal@gmail.com) adresine yazabilirsiniz.
